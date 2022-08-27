@@ -1,6 +1,6 @@
 Welcome to the ConsoleApps15 wiki!
 ### Console app 01:
-
+For my Console app 01 I have used several features such as Private Strings/Voids, Strings value, I have also used the educational video provided by CO453 Module Teacher(Derek)
 
 
 
